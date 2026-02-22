@@ -30,7 +30,7 @@ class DownloadController extends ChangeNotifier {
     //2 - Loop 10 times and increment the download progress ( 0 -> 0.1 -> 0.2 )
     //  - wait 1 second : await Future.delayed(const Duration(milliseconds: 1000));
     for (int i = 1; i <= 10; i++) {
-      await Future.delayed(Duration(seconds: 1));
+      await Future.delayed(const Duration(milliseconds: 1000));
       _progress = i / 10;
       notifyListeners();
     }
